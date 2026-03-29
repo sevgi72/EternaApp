@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|c:\\users\\sevgimf\\desktop\\eternaapp\\eternaapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|solutionrelative:eternaapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|c:\\users\\sevgimf\\desktop\\eternaapp\\eternaapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|solutionrelative:eternaapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|c:\\users\\sevgimf\\desktop\\eternaapp\\eternaapp\\data\\eternaappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|solutionrelative:eternaapp\\data\\eternaappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|c:\\users\\sevgimf\\desktop\\eternaapp\\eternaapp\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|solutionrelative:eternaapp\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|c:\\users\\sevgimf\\desktop\\eternaapp\\eternaapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|solutionrelative:eternaapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|c:\\users\\sevgimf\\desktop\\eternaapp\\eternaapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|solutionrelative:eternaapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|c:\\users\\sevgimf\\desktop\\eternaapp\\eternaapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|solutionrelative:eternaapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|c:\\users\\sevgimf\\desktop\\eternaapp\\eternaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6B66E76B-DCE6-4FB4-B35A-43B81738FE01}|EternaApp\\EternaApp.csproj|solutionrelative:eternaapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EternaApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EternaApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACUAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T10:18:00.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Slider.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Models\\Slider.cs",
+              "RelativeDocumentMoniker": "EternaApp\\Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Models\\Slider.cs",
+              "RelativeToolTip": "EternaApp\\Models\\Slider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:12:42.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EternaApp\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\appsettings.Development.json",
+              "RelativeToolTip": "EternaApp\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-29T10:10:13.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EternaApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EternaApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:06:54.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EternaAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Data\\EternaAppDbContext.cs",
+              "RelativeDocumentMoniker": "EternaApp\\Data\\EternaAppDbContext.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Data\\EternaAppDbContext.cs",
+              "RelativeToolTip": "EternaApp\\Data\\EternaAppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:04:38.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EternaApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EternaApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-29T10:00:59.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Program.cs",
+              "RelativeDocumentMoniker": "EternaApp\\Program.cs",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\Program.cs",
+              "RelativeToolTip": "EternaApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T10:00:49.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\appsettings.json",
+              "RelativeDocumentMoniker": "EternaApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\sevgimf\\Desktop\\EternaApp\\EternaApp\\appsettings.json",
+              "RelativeToolTip": "EternaApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-29T10:00:28.211Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
